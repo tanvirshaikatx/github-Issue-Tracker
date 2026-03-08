@@ -1,0 +1,21 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.font-bangla {
+  font-family: "Hind Siliguri", sans-serif;
+}
+
+.active {
+  background-color: #422ad5;
+  color: white;
+}
+
+/* issue border color */
+.issue-open {
+  border-top: 4px solid #22c55e;
+}
+
+.issue-closed {
+  border-top: 4px solid #8b5cf6;
+}
